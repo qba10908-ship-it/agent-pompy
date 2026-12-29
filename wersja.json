@@ -1,8 +1,8 @@
 {
- "wersja": "4.0",
+ "wersja": "4.0.1",
  "data": "2026-12-29",
- "plik": "agent_pompy_4.0.zip",
- "sha256": "0058117746d46b1775e70c392f0a4dbc318474d9e923b3269059e1e723e53dbd",
+ "plik": "agent_pompy_4.0.1.zip",
+ "sha256": "d93ced129691f10853ee05557dabe512831fd8f36e1bde186af962a67709906f",
  "zmiany": [
   "Agent wnioskuje z kilku śladów naraz. Odróżnia, czy pompkę podłogi wyłączył człowiek, harmonogram w aplikacji, sterownik podłogówki czy zanik prądu i czy gniazdko tylko straciło Wi-Fi. Na Pulpicie pisze, dlaczego tak uważa i jak bardzo jest pewny.",
   "Poprawka nauki: gdy gniazdko nie odpowiadało, agent zawsze uznawał, że podłoga nie grzeje. Przez to mógł się nauczyć, że dom stygnie dużo wolniej niż naprawdę. Teraz sprawdza po buforze i temperaturze wody, czy pompka pracuje.",
@@ -12,7 +12,8 @@
   "Gdy ciepła woda jest chłodna albo w salonie jest za zimno, pisze dlaczego i co przestawić.",
   "W Zdarzeniach zapisuje zaniki prądu i zmiany ustawień serwisowych pompy. Jedna kąpiel to jeden wpis, a nie kilka.",
   "Nie alarmuje już o gorącej wodzie na podłodze zaraz po postoju pompki, bo mieszacz potrzebuje wtedy kilkunastu minut. Alarm jest, gdy trwa to dłużej.",
-  "Gdy sam wyłączysz pompkę, zakładka Plan i rada podpowiada, o której najlepiej ją włączyć.",
+  "Gdy sam wyłączysz pompkę, zakładka Plan i rada podpowiada, o której najlepiej ją włączyć. Jeśli w gniazdku odlicza minutnik, agent wie, o której pompka ruszy sama.",
+  "Ostrzega, gdy gniazdko pompki jest ustawione tak, że po przerwie w zasilaniu zostaje wyłączone.",
   "Swoją średnią pomyłkę liczy na dobach, z których się nie uczył.",
   "Poprawka: koszt miesiąca na Pulpicie pomijał doby znane tylko z eksportów ecoNET, dlatego był niższy niż w zakładce Koszty."
  ],
