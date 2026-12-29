@@ -1,11 +1,10 @@
 {
- "wersja": "3.5.2",
+ "wersja": "3.6",
  "data": "2026-12-29",
- "plik": "agent_pompy_3.5.2.zip",
- "sha256": "ce086932caa8f1bf00d33d8e15d0ee74d07d7c2254c8bbfd257e269a7a984605",
+ "plik": "agent_pompy_3.6.zip",
+ "sha256": "805e2b099a0e2d2ad49f7fd0e00fd04d57526ebbc96ad68f3b277d01093107cd",
  "zmiany": [
-  "Agent rozumie, że sam wyłączyłeś pompkę podłogi: uwzględnia to w prognozie, w nauce i w ocenie nastaw. Przypomni o niej, gdy prąd stanieje, i jeszcze raz, gdy w salonie zrobi się za chłodno.",
-  "Poprawka: jako przepływ wody agent pokazywał otwarcie zaworu rozprężnego. Teraz pokazuje prawdziwy przepływ, a zapisane już dane i ciepło odszraniań przelicza sam."
+  "Nowa zakładka Parametry: wszystko, co moduł ecoNET oddaje w domowej sieci, ułożone według części instalacji, po polsku i z wyszukiwarką. Tylko do oglądania."
  ],
  "python": "3.10",
  "uklad": 1
