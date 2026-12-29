@@ -1,12 +1,12 @@
 {
- "wersja": "3.5",
+ "wersja": "3.5.1",
  "data": "2026-12-29",
- "plik": "agent_pompy_3.5.zip",
- "sha256": "7c82d5e60646e2e0c0ec45cbc8be5cf77fa5e04e5e84114097dda11b773028c4",
+ "plik": "agent_pompy_3.5.1.zip",
+ "sha256": "40e1203e8f7668129d6629a0d9f2f443e5fa4d511c279873d2526831b5021e5e",
  "zmiany": [
-  "Agent sam sprawdza, czy jest jego nowa wersja, daje o tym znać i ją wgrywa. Dane, nauka i ustawienia zostają.",
-  "Nową wersję najpierw wypróbowuje na kopii danych. Gdyby po wgraniu nie ruszyła, wraca do poprzedniej.",
-  "Instalacja na małym komputerze HP T520 krok po kroku."
+  "Agent inaczej pyta chmurę Tuya o pomiary termometru z czasu, gdy był wyłączony, bo dotychczasowe zapytanie odrzucała (błąd 40000308). W razie odmowy próbuje jeszcze dwóch innych sposobów.",
+  "Gdy chmura Tuya zamilknie w połowie odpowiedzi, agent czeka najwyżej 20 sekund. Wcześniej mógł przez to przestać się uczyć i sterować aż do ponownego uruchomienia.",
+  "Wczytanie wielu plików z ecoNET to jeden wpis w Zdarzeniach, a nie kilkanaście."
  ],
  "python": "3.10",
  "uklad": 1
