@@ -1,12 +1,11 @@
 {
- "wersja": "3.5.1",
+ "wersja": "3.5.2",
  "data": "2026-12-29",
- "plik": "agent_pompy_3.5.1.zip",
- "sha256": "40e1203e8f7668129d6629a0d9f2f443e5fa4d511c279873d2526831b5021e5e",
+ "plik": "agent_pompy_3.5.2.zip",
+ "sha256": "ce086932caa8f1bf00d33d8e15d0ee74d07d7c2254c8bbfd257e269a7a984605",
  "zmiany": [
-  "Agent inaczej pyta chmurę Tuya o pomiary termometru z czasu, gdy był wyłączony, bo dotychczasowe zapytanie odrzucała (błąd 40000308). W razie odmowy próbuje jeszcze dwóch innych sposobów.",
-  "Gdy chmura Tuya zamilknie w połowie odpowiedzi, agent czeka najwyżej 20 sekund. Wcześniej mógł przez to przestać się uczyć i sterować aż do ponownego uruchomienia.",
-  "Wczytanie wielu plików z ecoNET to jeden wpis w Zdarzeniach, a nie kilkanaście."
+  "Agent rozumie, że sam wyłączyłeś pompkę podłogi: uwzględnia to w prognozie, w nauce i w ocenie nastaw. Przypomni o niej, gdy prąd stanieje, i jeszcze raz, gdy w salonie zrobi się za chłodno.",
+  "Poprawka: jako przepływ wody agent pokazywał otwarcie zaworu rozprężnego. Teraz pokazuje prawdziwy przepływ, a zapisane już dane i ciepło odszraniań przelicza sam."
  ],
  "python": "3.10",
  "uklad": 1
