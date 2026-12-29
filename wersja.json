@@ -1,0 +1,13 @@
+{
+ "wersja": "3.5",
+ "data": "2026-12-29",
+ "plik": "agent_pompy_3.5.zip",
+ "sha256": "7c82d5e60646e2e0c0ec45cbc8be5cf77fa5e04e5e84114097dda11b773028c4",
+ "zmiany": [
+  "Agent sam sprawdza, czy jest jego nowa wersja, daje o tym znać i ją wgrywa. Dane, nauka i ustawienia zostają.",
+  "Nową wersję najpierw wypróbowuje na kopii danych. Gdyby po wgraniu nie ruszyła, wraca do poprzedniej.",
+  "Instalacja na małym komputerze HP T520 krok po kroku."
+ ],
+ "python": "3.10",
+ "uklad": 1
+}
