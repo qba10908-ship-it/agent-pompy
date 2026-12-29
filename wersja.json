@@ -1,10 +1,20 @@
 {
- "wersja": "3.6",
+ "wersja": "4.0",
  "data": "2026-12-29",
- "plik": "agent_pompy_3.6.zip",
- "sha256": "805e2b099a0e2d2ad49f7fd0e00fd04d57526ebbc96ad68f3b277d01093107cd",
+ "plik": "agent_pompy_4.0.zip",
+ "sha256": "0058117746d46b1775e70c392f0a4dbc318474d9e923b3269059e1e723e53dbd",
  "zmiany": [
-  "Nowa zakładka Parametry: wszystko, co moduł ecoNET oddaje w domowej sieci, ułożone według części instalacji, po polsku i z wyszukiwarką. Tylko do oglądania."
+  "Agent wnioskuje z kilku śladów naraz. Odróżnia, czy pompkę podłogi wyłączył człowiek, harmonogram w aplikacji, sterownik podłogówki czy zanik prądu i czy gniazdko tylko straciło Wi-Fi. Na Pulpicie pisze, dlaczego tak uważa i jak bardzo jest pewny.",
+  "Poprawka nauki: gdy gniazdko nie odpowiadało, agent zawsze uznawał, że podłoga nie grzeje. Przez to mógł się nauczyć, że dom stygnie dużo wolniej niż naprawdę. Teraz sprawdza po buforze i temperaturze wody, czy pompka pracuje.",
+  "Uczy się także wtedy, gdy komputer działa tylko kilka godzin dziennie: z chmury Tuya dowiaduje się, co się w tym czasie działo z gniazdkiem.",
+  "Z eksportów ecoNET poznaje prawdziwy COP Twojej pompy i to, przy jakiej pogodzie pokoje bywają dogrzane.",
+  "Gdy zwykle sam wyłączasz pompkę o tych samych godzinach, rada i prognoza to uwzględniają.",
+  "Gdy ciepła woda jest chłodna albo w salonie jest za zimno, pisze dlaczego i co przestawić.",
+  "W Zdarzeniach zapisuje zaniki prądu i zmiany ustawień serwisowych pompy. Jedna kąpiel to jeden wpis, a nie kilka.",
+  "Nie alarmuje już o gorącej wodzie na podłodze zaraz po postoju pompki, bo mieszacz potrzebuje wtedy kilkunastu minut. Alarm jest, gdy trwa to dłużej.",
+  "Gdy sam wyłączysz pompkę, zakładka Plan i rada podpowiada, o której najlepiej ją włączyć.",
+  "Swoją średnią pomyłkę liczy na dobach, z których się nie uczył.",
+  "Poprawka: koszt miesiąca na Pulpicie pomijał doby znane tylko z eksportów ecoNET, dlatego był niższy niż w zakładce Koszty."
  ],
  "python": "3.10",
  "uklad": 1
