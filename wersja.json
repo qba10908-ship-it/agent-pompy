@@ -1,8 +1,8 @@
 {
- "wersja": "4.1",
+ "wersja": "4.1.1",
  "data": "2026-12-30",
- "plik": "agent_pompy_4.1.zip",
- "sha256": "380975a8df6923e3c0ed8125afa7bd4774e7650c3644d862990feae55c26c78d",
+ "plik": "agent_pompy_4.1.1.zip",
+ "sha256": "359c59d4727e43dbe74905838f9932f4777c09db5687ebff72283259a1cbf131",
  "zmiany": [
   "Nowa zakładka Decyzje: co agent postanowił, na jakiej podstawie i czego się spodziewał, a potem co z tego wyszło i czy miał rację. Są tam też decyzje na próbę, czyli to, co zrobiłby z Twoją zgodą na sterowanie.",
   "Gdy z pomiarów nie da się czegoś sprawdzić, na przykład kto wyłączył pompkę, agent pyta o to na Pulpicie i uczy się z odpowiedzi.",
@@ -10,6 +10,7 @@
   "Napisz uwagę: przycisk na każdej zakładce, na przykład gdy w domu jest za zimno albo coś w panelu źle działa. Agent sam dopisze, co się wtedy działo, a gdy zgłosisz to samo w dwóch różnych dniach, podpowie, co przestawić.",
   "Agent zapisuje wszystko, co pomaga go poprawiać: o ile mylą się jego przewidywania i prognoza pogody, ile trwają obliczenia, jakie wyskakują błędy i które zakładki otwierasz. W raporcie jest też opis projektu, więc wystarczy go w nowej rozmowie. Zostaje to u Ciebie, dopóki sam nie wyślesz raportu.",
   "Poprawka planu pompki podłogi: z Twoją zgodą na sterowanie agent mógłby przełączać ją kilka razy dziennie i po trochu wychładzać dom. Teraz trzyma się planu, dopóki nie znajdzie wyraźnie lepszego, i pamięta, o ile dom już wystygł.",
+  "Gdy przestaniesz sam wyłączać pompkę o stałych godzinach, prognoza zauważy to po dwóch dniach, a nie po tygodniu.",
   "W Zdarzeniach widać, co i kiedy zmieniłeś w Ustawieniach.",
   "Pełne odpowiedzi pompy agent trzyma przez rok, a nie przez dwa tygodnie, więc przy następnych wersjach można do nich wrócić."
  ],
