@@ -1,19 +1,21 @@
 {
- "wersja": "4.1.1",
+ "wersja": "4.2",
  "data": "2026-12-30",
- "plik": "agent_pompy_4.1.1.zip",
- "sha256": "359c59d4727e43dbe74905838f9932f4777c09db5687ebff72283259a1cbf131",
+ "plik": "agent_pompy_4.2.zip",
+ "sha256": "b18f37ed5050ab9aa0839044e38f2e10baa2fe3e68b106a4f5c49577917a4c27",
  "zmiany": [
-  "Nowa zakładka Decyzje: co agent postanowił, na jakiej podstawie i czego się spodziewał, a potem co z tego wyszło i czy miał rację. Są tam też decyzje na próbę, czyli to, co zrobiłby z Twoją zgodą na sterowanie.",
-  "Gdy z pomiarów nie da się czegoś sprawdzić, na przykład kto wyłączył pompkę, agent pyta o to na Pulpicie i uczy się z odpowiedzi.",
-  "Raport dla Claude'a: jeden plik bez haseł. W zakładce Decyzje kliknij Pobierz raport i wrzuć plik do rozmowy.",
-  "Napisz uwagę: przycisk na każdej zakładce, na przykład gdy w domu jest za zimno albo coś w panelu źle działa. Agent sam dopisze, co się wtedy działo, a gdy zgłosisz to samo w dwóch różnych dniach, podpowie, co przestawić.",
-  "Agent zapisuje wszystko, co pomaga go poprawiać: o ile mylą się jego przewidywania i prognoza pogody, ile trwają obliczenia, jakie wyskakują błędy i które zakładki otwierasz. W raporcie jest też opis projektu, więc wystarczy go w nowej rozmowie. Zostaje to u Ciebie, dopóki sam nie wyślesz raportu.",
-  "Poprawka planu pompki podłogi: z Twoją zgodą na sterowanie agent mógłby przełączać ją kilka razy dziennie i po trochu wychładzać dom. Teraz trzyma się planu, dopóki nie znajdzie wyraźnie lepszego, i pamięta, o ile dom już wystygł.",
-  "Gdy przestaniesz sam wyłączać pompkę o stałych godzinach, prognoza zauważy to po dwóch dniach, a nie po tygodniu.",
-  "W Zdarzeniach widać, co i kiedy zmieniłeś w Ustawieniach.",
-  "Pełne odpowiedzi pompy agent trzyma przez rok, a nie przez dwa tygodnie, więc przy następnych wersjach można do nich wrócić."
+  "Gdy komputer jest wyłączony, agent nie traci już wątku. Z chmury Tuya dowiaduje się, kiedy pompka podłogi stała, a z licznika pompy, jak długo pracowała sprężarka. Przedtem zakładał, że pompka wtedy pracowała, dlatego myliły się prognozy i nauka.",
+  "Po takiej przerwie sam wyciąga wnioski: czy pompkę wyłączył człowiek, czy harmonogram w Smart Life, i czy ktoś wtedy wietrzył.",
+  "Koszty: kliknij dobę, a zobaczysz, dlaczego kosztowała więcej albo mniej niż poprzednia. Niżej jest porównanie tydzień po tygodniu, a w poniedziałek rano agent sam przyśle podsumowanie.",
+  "Pokoje: po prądzie, jaki bierze pompka podłogi, agent poznaje, ile pętli grzeje i które to pokoje. Wpisz listę pokoi w Ustawieniach, w części Pompka podłogi, a w zakładce Nauka zobaczysz, kiedy który grzał. Pokoje z tą samą liczbą pętli odróżni po jednej próbie, przez którą Cię poprowadzi.",
+  "Blok Dziś obejmuje całą dobę, także godziny z wyłączonym komputerem, i mówi wprost, czego agent nie wie. Ten miesiąc pokazuje, od którego dnia zna koszty.",
+  "Kopia danych poza dyskiem komputera: Ustawienia, Kopia danych. Raz w tygodniu agent zapisze ją na OneDrive, pendrive albo drugi dysk, bez haseł i kluczy.",
+  "Bezpieczeństwo: od teraz agent wgrywa tylko wersje podpisane Twoim kluczem. Nawet ktoś, kto dostałby się do Twojego konta na GitHubie, nie podsunie mu obcego programu.",
+  "Poprawka: gdy sam wyłączyłeś pompkę podłogi, a potem gniazdko zniknęło z sieci i komputer spał, agent mógł ją z powrotem włączyć. Teraz pamięta, że wyłączyłeś ją Ty.",
+  "Na dużym monitorze panel korzysta z całej szerokości, zamiast zostawiać puste miejsce po prawej.",
+  "Zdarzenia: wczytanie plików z ecoNET to jeden wpis, a nie osobny dla każdego pliku. Stare powtórki zniknęły."
  ],
  "python": "3.10",
- "uklad": 1
+ "uklad": 1,
+ "podpis": "26b3f471069d9a098f469f9e8af6c8ea8c59d85a04dfdc2e96e4248c6c92d148c7d77219a6fe6ea6729b91ef02589d7e0171fa9036bd77587442574cb18318d2aac8ec75851e98f81443f96a4af0b099724c123c609430cc520616448b44e6b6818f659e01249c14b0e3c268e35588a79f071ba4326e2b749237a19b6e110f93126ed2546e3914ae8f95d4d3b8908f9cbcf32a94205fbd105d14259f113a155ce8df5cf8c37262d71d0c2792c32f64c28bc4095f01ccce7fbfbbefc6c32864914750fe641c44453f5ee9cc3c84cb49578a0c0b868fcb2d5edffaeb9ab3a7b7149e903c15b6be5844383932c5b4fddd352822c0d861f156687179d1f65ea923e7d08b29f5112bba8d313bd777a84afaa9b284000a486e945d1535356afba111d4a00928b6d85d62169ed1201b6e0c4929b44c5e13af7f1a4d12b6cf84a180793db74388b61e040616c111db8b19c14ecc4bd21222bf44647939b410175e6f9a00d298ef698cc8dde3b826d86769daebfb6d5359f7e357277e42fa655ddc121272"
 }
