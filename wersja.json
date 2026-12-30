@@ -1,21 +1,17 @@
 {
- "wersja": "4.0.1",
- "data": "2026-12-29",
- "plik": "agent_pompy_4.0.1.zip",
- "sha256": "d93ced129691f10853ee05557dabe512831fd8f36e1bde186af962a67709906f",
+ "wersja": "4.1",
+ "data": "2026-12-30",
+ "plik": "agent_pompy_4.1.zip",
+ "sha256": "380975a8df6923e3c0ed8125afa7bd4774e7650c3644d862990feae55c26c78d",
  "zmiany": [
-  "Agent wnioskuje z kilku śladów naraz. Odróżnia, czy pompkę podłogi wyłączył człowiek, harmonogram w aplikacji, sterownik podłogówki czy zanik prądu i czy gniazdko tylko straciło Wi-Fi. Na Pulpicie pisze, dlaczego tak uważa i jak bardzo jest pewny.",
-  "Poprawka nauki: gdy gniazdko nie odpowiadało, agent zawsze uznawał, że podłoga nie grzeje. Przez to mógł się nauczyć, że dom stygnie dużo wolniej niż naprawdę. Teraz sprawdza po buforze i temperaturze wody, czy pompka pracuje.",
-  "Uczy się także wtedy, gdy komputer działa tylko kilka godzin dziennie: z chmury Tuya dowiaduje się, co się w tym czasie działo z gniazdkiem.",
-  "Z eksportów ecoNET poznaje prawdziwy COP Twojej pompy i to, przy jakiej pogodzie pokoje bywają dogrzane.",
-  "Gdy zwykle sam wyłączasz pompkę o tych samych godzinach, rada i prognoza to uwzględniają.",
-  "Gdy ciepła woda jest chłodna albo w salonie jest za zimno, pisze dlaczego i co przestawić.",
-  "W Zdarzeniach zapisuje zaniki prądu i zmiany ustawień serwisowych pompy. Jedna kąpiel to jeden wpis, a nie kilka.",
-  "Nie alarmuje już o gorącej wodzie na podłodze zaraz po postoju pompki, bo mieszacz potrzebuje wtedy kilkunastu minut. Alarm jest, gdy trwa to dłużej.",
-  "Gdy sam wyłączysz pompkę, zakładka Plan i rada podpowiada, o której najlepiej ją włączyć. Jeśli w gniazdku odlicza minutnik, agent wie, o której pompka ruszy sama.",
-  "Ostrzega, gdy gniazdko pompki jest ustawione tak, że po przerwie w zasilaniu zostaje wyłączone.",
-  "Swoją średnią pomyłkę liczy na dobach, z których się nie uczył.",
-  "Poprawka: koszt miesiąca na Pulpicie pomijał doby znane tylko z eksportów ecoNET, dlatego był niższy niż w zakładce Koszty."
+  "Nowa zakładka Decyzje: co agent postanowił, na jakiej podstawie i czego się spodziewał, a potem co z tego wyszło i czy miał rację. Są tam też decyzje na próbę, czyli to, co zrobiłby z Twoją zgodą na sterowanie.",
+  "Gdy z pomiarów nie da się czegoś sprawdzić, na przykład kto wyłączył pompkę, agent pyta o to na Pulpicie i uczy się z odpowiedzi.",
+  "Raport dla Claude'a: jeden plik bez haseł. W zakładce Decyzje kliknij Pobierz raport i wrzuć plik do rozmowy.",
+  "Napisz uwagę: przycisk na każdej zakładce, na przykład gdy w domu jest za zimno albo coś w panelu źle działa. Agent sam dopisze, co się wtedy działo, a gdy zgłosisz to samo w dwóch różnych dniach, podpowie, co przestawić.",
+  "Agent zapisuje wszystko, co pomaga go poprawiać: o ile mylą się jego przewidywania i prognoza pogody, ile trwają obliczenia, jakie wyskakują błędy i które zakładki otwierasz. W raporcie jest też opis projektu, więc wystarczy go w nowej rozmowie. Zostaje to u Ciebie, dopóki sam nie wyślesz raportu.",
+  "Poprawka planu pompki podłogi: z Twoją zgodą na sterowanie agent mógłby przełączać ją kilka razy dziennie i po trochu wychładzać dom. Teraz trzyma się planu, dopóki nie znajdzie wyraźnie lepszego, i pamięta, o ile dom już wystygł.",
+  "W Zdarzeniach widać, co i kiedy zmieniłeś w Ustawieniach.",
+  "Pełne odpowiedzi pompy agent trzyma przez rok, a nie przez dwa tygodnie, więc przy następnych wersjach można do nich wrócić."
  ],
  "python": "3.10",
  "uklad": 1
