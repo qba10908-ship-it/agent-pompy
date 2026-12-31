@@ -1,21 +1,28 @@
 {
- "wersja": "4.2",
- "data": "2026-12-30",
- "plik": "agent_pompy_4.2.zip",
- "sha256": "b18f37ed5050ab9aa0839044e38f2e10baa2fe3e68b106a4f5c49577917a4c27",
+ "wersja": "4.3",
+ "data": "2026-12-31",
+ "plik": "agent_pompy_4.3.zip",
+ "sha256": "4f0b54b9441f4d0802bd7fb7cb26811cd5663c2cfe3cc7cce6853057d2ddfb5c",
  "zmiany": [
-  "Gdy komputer jest wyłączony, agent nie traci już wątku. Z chmury Tuya dowiaduje się, kiedy pompka podłogi stała, a z licznika pompy, jak długo pracowała sprężarka. Przedtem zakładał, że pompka wtedy pracowała, dlatego myliły się prognozy i nauka.",
-  "Po takiej przerwie sam wyciąga wnioski: czy pompkę wyłączył człowiek, czy harmonogram w Smart Life, i czy ktoś wtedy wietrzył.",
-  "Koszty: kliknij dobę, a zobaczysz, dlaczego kosztowała więcej albo mniej niż poprzednia. Niżej jest porównanie tydzień po tygodniu, a w poniedziałek rano agent sam przyśle podsumowanie.",
-  "Pokoje: po prądzie, jaki bierze pompka podłogi, agent poznaje, ile pętli grzeje i które to pokoje. Wpisz listę pokoi w Ustawieniach, w części Pompka podłogi, a w zakładce Nauka zobaczysz, kiedy który grzał. Pokoje z tą samą liczbą pętli odróżni po jednej próbie, przez którą Cię poprowadzi.",
-  "Blok Dziś obejmuje całą dobę, także godziny z wyłączonym komputerem, i mówi wprost, czego agent nie wie. Ten miesiąc pokazuje, od którego dnia zna koszty.",
-  "Kopia danych poza dyskiem komputera: Ustawienia, Kopia danych. Raz w tygodniu agent zapisze ją na OneDrive, pendrive albo drugi dysk, bez haseł i kluczy.",
-  "Bezpieczeństwo: od teraz agent wgrywa tylko wersje podpisane Twoim kluczem. Nawet ktoś, kto dostałby się do Twojego konta na GitHubie, nie podsunie mu obcego programu.",
-  "Poprawka: gdy sam wyłączyłeś pompkę podłogi, a potem gniazdko zniknęło z sieci i komputer spał, agent mógł ją z powrotem włączyć. Teraz pamięta, że wyłączyłeś ją Ty.",
-  "Na dużym monitorze panel korzysta z całej szerokości, zamiast zostawiać puste miejsce po prawej.",
-  "Zdarzenia: wczytanie plików z ecoNET to jeden wpis, a nie osobny dla każdego pliku. Stare powtórki zniknęły."
+  "Rada jednym kliknięciem: na Pulpicie i w zakładce Plan i rada jest przycisk Wpisz do pompy. Pokaże, co się zmieni, a po potwierdzeniu agent wpisze to do pompy razem z harmonogramami i sprawdzi, czy się przyjęło. Stała zgoda nie jest potrzebna, wystarczy raz zrobiona próba zapisu.",
+  "Powrót jednym kliknięciem: Wróć do poprzednich nastaw jest w tych samych miejscach. W zakładce Plan i rada, w części Wcześniejsze nastawy, są wszystkie, jakie pompa miała, odkąd działa agent. Mają daty i do każdych wrócisz.",
+  "Czy pompa pracuje tak jak dawniej: na górze zakładki Parametry agent porównuje ją z poprzednimi zimami, przy tej samej pogodzie i temperaturze wody. Gdy coś odbiega od normy, pisze, co się zmieniło, skąd to się może brać (na przykład brudny filtr, oblodzony wymiennik albo ubytek czynnika) i co zrobić.",
+  "Zmiana ustawień albo programu pompy to nie usterka: agent mówi, co i kiedy się zmieniło, przez tydzień tylko patrzy, a potem ocenia, czy pompa pracuje lepiej, czy gorzej i w czym.",
+  "Alarmy: w Zdarzeniach kliknij nazwę alarmu, a zobaczysz, co się działo po kolei, dlaczego do niego doszło i jak go uniknąć. Przy nowym alarmie agent pisze to od razu.",
+  "Agent ostrzega też, gdy pompa długo grzeje, a woda nie robi się cieplejsza, i gdy z instalacji ubywa wody.",
+  "Historia: Pobierz wszystkie pomiary w jednym pliku daje eksporty z ecoNET i odczyty agenta razem, bez haseł i numeru modułu. W części Przegrzanie widać na jednym wykresie przegrzanie zmierzone i zadane, a obok zawór rozprężny. Przycisk Wszystko pokazuje cały zapis od pierwszego pomiaru.",
+  "Przy pierwszym uruchomieniu tej wersji agent sam przeczyta jeszcze raz Twoje pliki z ecoNET, bo dotąd pomijał w nich przegrzanie, zawór i ciśnienia. Trwa to kilkanaście sekund.",
+  "Ostrzeżenie, gdy doba albo tydzień wychodzi za drogo: agent porównuje koszt z prostym harmonogramem przy tej samej pogodzie, a rano pisze, co sprawdzić.",
+  "Uczciwe porównanie: przy radzie widać też, ile kosztowałyby prostsze sposoby, czyli ręczne wyłączanie pompki podłogi i harmonogram wpisany raz.",
+  "Po wpisaniu nastaw widać, ile dób liczy się już do oceny i dlaczego inne odpadły. Po ośmiu agent mówi, ile zmiana dała, i osobno, co wynika z samego licznika, bez modelu domu. Gdyby nowe nastawy szkodziły, na przykład w salonie zrobiło się za chłodno, napisze o tym i podpowie powrót.",
+  "Plan liczy się z tym, przy ilu stopniach termostat w salonie zamyka ogrzewanie, gdy tylko agent to pozna.",
+  "Przed mrozem, przy jakim sprężarka stawała już na alarmie, agent uprzedza i mówi, jak często tak było.",
+  "Po wgraniu nowej wersji agent przez dwie doby pilnuje, czy nie zgłasza ona błędów. Gdyby zgłaszała, napisze o tym i podpowie powrót do poprzedniej.",
+  "Nauka pokazuje, przez ile godzin w ostatnim tygodniu agent widział dom, a Koszty, ile kosztuje prąd samego komputera. Raz na kwartał agent przypomni o przegrzaniu zasobnika z ciepłą wodą.",
+  "Poprawka: gdy zapis nastaw urwał się w połowie, a pompa potem długo nie przyjmowała poleceń, agent mógł zapomnieć, do czego ma wrócić. Teraz próbuje do skutku.",
+  "Poprawka: po próbie pokoi agent mógł przestać rozpoznawać, które grzeją, gdy jeden z nich był zakręcony przez całe tygodnie."
  ],
  "python": "3.10",
  "uklad": 1,
- "podpis": "26b3f471069d9a098f469f9e8af6c8ea8c59d85a04dfdc2e96e4248c6c92d148c7d77219a6fe6ea6729b91ef02589d7e0171fa9036bd77587442574cb18318d2aac8ec75851e98f81443f96a4af0b099724c123c609430cc520616448b44e6b6818f659e01249c14b0e3c268e35588a79f071ba4326e2b749237a19b6e110f93126ed2546e3914ae8f95d4d3b8908f9cbcf32a94205fbd105d14259f113a155ce8df5cf8c37262d71d0c2792c32f64c28bc4095f01ccce7fbfbbefc6c32864914750fe641c44453f5ee9cc3c84cb49578a0c0b868fcb2d5edffaeb9ab3a7b7149e903c15b6be5844383932c5b4fddd352822c0d861f156687179d1f65ea923e7d08b29f5112bba8d313bd777a84afaa9b284000a486e945d1535356afba111d4a00928b6d85d62169ed1201b6e0c4929b44c5e13af7f1a4d12b6cf84a180793db74388b61e040616c111db8b19c14ecc4bd21222bf44647939b410175e6f9a00d298ef698cc8dde3b826d86769daebfb6d5359f7e357277e42fa655ddc121272"
+ "podpis": "0105928482f447ace9a402287f1422128e980c0f6a867be5b056daa24bd20b19aa3358bd637402d987f494448787ae297348e1543ca35097bf28fa3b92f745b6a3a67e2210fb578c16a6fc67d3878cba28e2f714a5dcef3a1510f34dbfada461642bd1fbfe81bc5d1e5ffb69f15635d75ec93a282428e72fd66146a6024732c66ff44dd16354aeb6a5f71196bef4c25e1d282bff16689725c7f01aabab06f831f3c8a019c4ab9e8fb7995f495dfa1a8d33ac9723be2ceab222cb83297966fbeb52ad8034a30e9822a6a9a3d5b7bdab46351c1d8c4c29f97943277c10130932441e14a58686cd6468685a3f3db23311ead60c8a7b24b24481fc151c34fcc872555fad43ea682bbfd477e30fa3669a91fb41a0f8e9886e09c0691b280469bceca936bb402e06caf7773899a01b3fce485e14717e50cf211b3938346edbc319f41418606d8ca4915f7359387c742def331f9b954f28325084c8b7eae6a926fb62fbd79283b5946779255a875de8b6c5010ea6b699cd115471d611dafc10a898b867"
 }
